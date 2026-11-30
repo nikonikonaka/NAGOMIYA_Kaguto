@@ -1898,6 +1898,10 @@ PrefabInstance:
       propertyPath: bulletPrefab
       value: 
       objectReference: {fileID: 5210811331865113822, guid: 8f60c2daf7b4497468e2af6cb173aa86, type: 3}
+    - target: {fileID: 2141098691741282293, guid: 0a4d695857ccec5458f1580c99def8c5, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 6200000, guid: 4993231165f2bc546b7a07945cfb0c8d, type: 2}
     - target: {fileID: 4343008275852287083, guid: 0a4d695857ccec5458f1580c99def8c5, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -1908,7 +1912,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6889836235961024456, guid: 0a4d695857ccec5458f1580c99def8c5, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8013770978078421777, guid: 0a4d695857ccec5458f1580c99def8c5, type: 3}
       propertyPath: m_Mass
