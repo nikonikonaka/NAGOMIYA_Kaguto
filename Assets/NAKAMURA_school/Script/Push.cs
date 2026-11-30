@@ -40,8 +40,8 @@ public class Push : MonoBehaviour
         );
 
         // “®‚«‚ðƒŠƒZƒbƒg
-        rb.linearVelocity = Vector2.zero;
-        rb.angularVelocity = 0f;
+   //     rb.linearVelocity = Vector2.zero;
+      //  rb.angularVelocity = 1f;
     }
 }
 
