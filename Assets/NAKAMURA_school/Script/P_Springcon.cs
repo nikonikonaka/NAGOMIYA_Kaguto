@@ -77,14 +77,14 @@ public class P_Springcon : MonoBehaviour
         }
 
         // 空中X → スクリューアタック
-        if (!player.IsGrounded() &&
+        if (!player.IsGroundedPure() &&
             player.myPad.buttonNorth.wasPressedThisFrame &&
             !attacking)
         {
             StartScrewAttack();
         }
         // 地上X → オーラ
-        else if (player.IsGrounded() &&
+        else if (player.IsGroundedPure() &&
                  player.myPad.buttonWest.wasPressedThisFrame)
         {
             auraCount++;
@@ -207,7 +207,7 @@ public class P_Springcon : MonoBehaviour
         attacking = true;
         screwAttacking = false;
 
-        player.lockControl = true;
+        player.StartLock(attackTime);
 
         timer = attackTime;
 

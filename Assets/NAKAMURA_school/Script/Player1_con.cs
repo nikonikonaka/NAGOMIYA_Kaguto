@@ -241,10 +241,15 @@ public class Player1_con : MonoBehaviour, IPlayerController
         isGrounded = false;
     }
 
+    public bool IsGroundedPure()
+    {
+        return isGrounded;
+    }//new
     public bool IsGrounded()
     {
         return groundCheck != null &&
-               groundCheck.isGround;
+               groundCheck.isGround ;
+
 
     }
     public void StartLock(float time)
