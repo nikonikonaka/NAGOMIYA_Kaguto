@@ -2741,7 +2741,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5010031976791115483, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5908318642024751171, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5955295342957004815, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_Material
@@ -2749,7 +2753,7 @@ PrefabInstance:
       objectReference: {fileID: 6200000, guid: d5180852f0791794ab66dc018c8ea203, type: 2}
     - target: {fileID: 6732772983554263046, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_Mass
-      value: 200
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 6732772983554263046, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_Material
@@ -2769,11 +2773,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6732772983554263046, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_LinearDamping
-      value: 100
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 6732772983554263046, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_AngularDamping
-      value: 100
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 8143495614036521577, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_Enabled
@@ -2837,7 +2841,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 2042224092921969013}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 227403972}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1be62dc649af65647b505cb4750eeaf4, type: 3}
   m_Name: 
