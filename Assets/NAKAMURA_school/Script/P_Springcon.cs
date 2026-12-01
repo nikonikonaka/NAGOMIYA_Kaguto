@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 
 public class P_Springcon : MonoBehaviour
@@ -9,6 +10,10 @@ public class P_Springcon : MonoBehaviour
 
     [Header("オーラ")]
     public GameObject auraObject;
+
+    [Header("SE")]
+    public AudioSource audioSource;
+    
 
     [Header("プレイヤー")]
     public Player1_con player;
@@ -46,11 +51,12 @@ public class P_Springcon : MonoBehaviour
 
     private float attackDirection;
     private float attackVelocity;
+    private AudioClip dashSE;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-
+        audioSource = GetComponent<AudioSource>();
         ShowImage(defaultImage);
 
         if (auraObject != null)
@@ -109,6 +115,10 @@ public class P_Springcon : MonoBehaviour
             // スティック入ってる
             if (Mathf.Abs(stick) > 0.1f)
             {
+                if ( audioSource != null)
+                {
+                    audioSource.Play();
+                }
                 StartAttack();
             }
             // Bだけ
