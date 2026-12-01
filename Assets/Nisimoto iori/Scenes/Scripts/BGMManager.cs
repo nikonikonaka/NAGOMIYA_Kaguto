@@ -7,9 +7,11 @@ public class BGMManager : MonoBehaviour
     [Header("BGM再生用")]
     public AudioSource audioSource;
 
+    [Header("タイトルBGM")]
+    public AudioClip titleBGM;
+
     private void Awake()
     {
-        // 重複防止
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
@@ -17,15 +19,17 @@ public class BGMManager : MonoBehaviour
         }
 
         Instance = this;
-
-        // シーン移動後も維持
         DontDestroyOnLoad(gameObject);
 
-        // 保存されたBGM音量を読み込む
         audioSource.volume = PlayerPrefs.GetFloat("BGMVolume", 1f);
+        audioSource.loop = true;
     }
 
-    // BGM音量変更
+    private void Start()
+    {
+        PlayBGM(titleBGM);
+    }
+
     public void SetVolume(float volume)
     {
         audioSource.volume = volume;
@@ -34,9 +38,14 @@ public class BGMManager : MonoBehaviour
         PlayerPrefs.Save();
     }
 
-    // BGM再生
     public void PlayBGM(AudioClip clip)
     {
+        if (clip == null)
+        {
+            Debug.LogWarning("BGMが設定されていません！");
+            return;
+        }
+
         if (audioSource.clip == clip && audioSource.isPlaying)
             return;
 
@@ -45,7 +54,6 @@ public class BGMManager : MonoBehaviour
         audioSource.Play();
     }
 
-    // BGM停止
     public void StopBGM()
     {
         audioSource.Stop();
