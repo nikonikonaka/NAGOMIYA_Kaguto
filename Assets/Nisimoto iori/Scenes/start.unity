@@ -3219,7 +3219,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   audioSource: {fileID: 2103415328}
   cursorSE: {fileID: 8300000, guid: fe4e19cecab72f044b42e1190a989514, type: 3}
-  confirmSE: {fileID: 8300000, guid: bd125d352756fe64995fdc56cf152c65, type: 3}
+  confirmSE: {fileID: 8300000, guid: 0000fe51a29ffe1408045252f1a19445, type: 3}
 --- !u!4 &2103415330
 Transform:
   m_ObjectHideFlags: 0
