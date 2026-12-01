@@ -2469,6 +2469,10 @@ PrefabInstance:
       propertyPath: healthBar
       value: 
       objectReference: {fileID: 1270707809}
+    - target: {fileID: 5954842848089569950, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9021759136604632288, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.83
