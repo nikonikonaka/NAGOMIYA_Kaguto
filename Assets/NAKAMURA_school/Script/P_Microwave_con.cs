@@ -15,6 +15,9 @@ public class P_Microwave_con : MonoBehaviour
     [Header("プレイヤー")]
     public Player2_con player;
 
+    [Header("爆発音")]
+    public AudioSource explosionSE;
+
     [Header("爆発")]
     public float heatTime = 3f;
     public float explosionRadius = 3f;
@@ -100,6 +103,13 @@ public class P_Microwave_con : MonoBehaviour
         {
             anim.Play(0, 0, 0f);
             anim.Update(0f);
+        }
+
+        // 爆発音
+        if (explosionSE != null)
+        {
+            explosionSE.Stop();
+            explosionSE.Play();
         }
 
         // 開いたレンジも同時表示
