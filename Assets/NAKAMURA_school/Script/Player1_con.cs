@@ -89,7 +89,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
             if (lockTimer <= 0f)
             {
                 lockControl = false;
-                lockTimer = 0f;
+                lockTimer = 1f;
             }
 
             return;
@@ -167,7 +167,11 @@ public class Player1_con : MonoBehaviour, IPlayerController
         {
             Debug.Log("P1 knockback = TRUE");
 
-            lockControl = true;
+            if (!lockControl)
+            {
+                lockControl = true;
+            }
+      
             lockTimer = 0.5f;
             knockback = false; // ‹­§‰ðœ
 
