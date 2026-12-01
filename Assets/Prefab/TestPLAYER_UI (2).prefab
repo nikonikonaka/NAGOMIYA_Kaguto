@@ -986,6 +986,7 @@ MonoBehaviour:
   explosionImage: {fileID: 6325750828895776239}
   openedImage: {fileID: 1827080414513480320}
   player: {fileID: 7324337297019248683}
+  explosionSE: {fileID: 1236402807524294080}
   heatTime: 3
   explosionRadius: 3
   damage: 3000
@@ -1040,6 +1041,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 7324337297019248683}
   consentAnim: {fileID: 6448167047354634819}
+  mutiSE: {fileID: 3834141399254896216}
   consentAnimator: {fileID: 5204786852556423019}
   attackRadius: 2
   damage: 750
