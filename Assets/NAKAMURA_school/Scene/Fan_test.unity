@@ -459,7 +459,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e1044211b9e15b34fabec2024e25e9be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bulletPrefab: {fileID: 5210811331865113822, guid: 8f60c2daf7b4497468e2af6cb173aa86, type: 3}
+  bulletPrefab: {fileID: 5210811331865113822, guid: 762f0eead6643a14fa3c5cd5ebcbe0c5, type: 3}
   shotPoint: {fileID: 5560224}
   coolTime: 0.5
 --- !u!114 &5560229
@@ -715,7 +715,7 @@ GameObject:
   - component: {fileID: 393505006}
   - component: {fileID: 393505007}
   - component: {fileID: 393505008}
-  m_Layer: 0
+  m_Layer: 5
   m_Name: Boost
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -86,6 +86,17 @@ public class P_Guncool : MonoBehaviour
         Projectile proj =
             bullet.GetComponent<Projectile>();
 
+        OtiDama oti =
+    bullet.GetComponent<OtiDama>();
+
+        if (oti != null)
+        {
+            oti.Initialize(
+                dir,
+                gameObject
+            );
+        }
+
         if (proj != null)
         {
             proj.Initialize(
