@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 5324583347672759763}
   - component: {fileID: 3097376667217034244}
   - component: {fileID: 1189784127200668360}
-  m_Layer: 4
+  m_Layer: 6
   m_Name: otidama
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -212,7 +212,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   fallSpeed: 8
   groundSpeed: 5
-  damage: 300
+  damage: 100
   lifeTime: 5
   groundLayer:
     serializedVersion: 2

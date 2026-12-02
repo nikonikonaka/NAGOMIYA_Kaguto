@@ -199,6 +199,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 2.667
       objectReference: {fileID: 0}
+    - target: {fileID: 2548148049734442072, guid: 48b10883727a90a44a53a6eaf5425f91, type: 3}
+      propertyPath: resultSprite
+      value: 
+      objectReference: {fileID: 6147777685625707044, guid: b88e5c49fa7728f4780e37c73a130a9a, type: 3}
     - target: {fileID: 3389793119035969163, guid: 48b10883727a90a44a53a6eaf5425f91, type: 3}
       propertyPath: m_Size.x
       value: 6.304093
@@ -461,7 +465,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bulletPrefab: {fileID: 5210811331865113822, guid: 762f0eead6643a14fa3c5cd5ebcbe0c5, type: 3}
   shotPoint: {fileID: 5560224}
-  coolTime: 0.5
+  coolTime: 1
 --- !u!114 &5560229
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -506,11 +510,11 @@ MonoBehaviour:
   fanCharge: {fileID: 5560250}
   waterAnim: {fileID: 393505003}
   attackOffset: {x: 1.5, y: 0}
-  attackSize: {x: 3, y: 1.5}
-  damage: 100
+  attackSize: {x: 3, y: 5}
+  damage: 1000
   force: 35
   attackUpForce: 3
-  consumeInterval: 0.2
+  consumeInterval: 0.18
 --- !u!114 &5560250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -531,7 +535,7 @@ MonoBehaviour:
   groundCheckDepth: 0.08
   auraObject: {fileID: 5560226}
   maxAura: 10
-  cooldownDuration: 5
+  cooldownDuration: 6
 --- !u!1 &21870434
 GameObject:
   m_ObjectHideFlags: 0
