@@ -6,54 +6,25 @@ public class P_TVCon : MonoBehaviour
     [Header("プレイヤー")]
     public Player1_con player;
 
-    [Header("テレビ本体")]
-    public SpriteRenderer mySprite;
+    [Header("弾Prefab")]
+    public GameObject[] bulletPrefabs;
 
-    [Header("画面中心")]
-    public Transform screenPoint;
+    [Header("オーラPrefab")]
+    public GameObject[] auraPrefabs;
 
-    [Header("表示キャラ")]
-    public GameObject[] characterPrefabs;
+    [Header("発射位置")]
+    public Transform shotPoint;
 
-    [Header("TV画面サイズ")]
-    public float targetDisplaySize = 1.2f;
-
-    [Header("攻撃範囲")]
-    public Vector2 attackSize =
-        new Vector2(3f, 2f);
-
-    public float attackDistance = 2f;
-
-    [Header("ダメージ")]
-    public int waterDamage = 40;
-    public int springDamage = 35;
-    public int gunDamage = 30;
-    public int swordDamage = 50;
-
-    [Header("吹っ飛ばし")]
-    public float waterForce = 20f;
-    public float springForce = 35f;
-    public float gunForce = 25f;
-    public float swordForce = 45f;
+    [Header("オーラ表示位置")]
+    public Transform auraPoint;
 
     private int currentIndex = 0;
 
-    private GameObject currentCharacter;
-
-    public enum TVMode
-    {
-        Water,
-        Spring,
-        Gun,
-        Sword
-    }
-
-    private TVMode currentMode =
-        TVMode.Water;
+    private GameObject currentAura;
 
     void Start()
     {
-        SpawnCharacter();
+        UpdateAura();
     }
 
     void Update()
@@ -64,310 +35,140 @@ public class P_TVCon : MonoBehaviour
         if (player.myPad == null)
             return;
 
-        UpdateFlip();
-
-        // Bでキャラ切替
+        // Bで弾切替
         if (player.myPad.buttonEast.wasPressedThisFrame)
         {
-            NextCharacter();
+            NextBullet();
         }
 
-        // Xで攻撃
+        // Xで発射
         if (player.myPad.buttonNorth.wasPressedThisFrame)
         {
-            UseSkill();
+            Shoot();
         }
+
+        UpdateAuraDirection();
     }
 
-    void NextCharacter()
+    void NextBullet()
     {
-        if (characterPrefabs == null)
+        if (bulletPrefabs == null)
             return;
 
-        if (characterPrefabs.Length == 0)
+        if (bulletPrefabs.Length == 0)
             return;
 
         currentIndex++;
 
-        if (currentIndex >= characterPrefabs.Length)
+        if (currentIndex >= bulletPrefabs.Length)
         {
             currentIndex = 0;
         }
 
-        currentMode =
-            (TVMode)Mathf.Clamp(
-                currentIndex,
-                0,
-                3
-            );
-
-        SpawnCharacter();
+        UpdateAura();
 
         Debug.Log(
-            "切替 : " +
-            currentMode
+            "現在の弾 : " +
+            bulletPrefabs[currentIndex].name
         );
     }
 
-    void SpawnCharacter()
+    void UpdateAura()
     {
-        if (screenPoint == null)
+        if (auraPrefabs == null)
             return;
 
-        if (characterPrefabs == null)
+        if (auraPrefabs.Length == 0)
             return;
 
-        if (characterPrefabs.Length == 0)
+        if (currentIndex >= auraPrefabs.Length)
             return;
 
-        if (currentCharacter != null)
+        if (currentAura != null)
         {
-            Destroy(currentCharacter);
+            Destroy(currentAura);
         }
 
-        currentCharacter =
+        if (auraPoint == null)
+            return;
+
+        currentAura =
             Instantiate(
-                characterPrefabs[currentIndex],
-                screenPoint
+                auraPrefabs[currentIndex],
+                auraPoint
             );
 
-        currentCharacter.transform.localPosition =
+        currentAura.transform.localPosition =
             Vector3.zero;
 
-        currentCharacter.transform.localRotation =
+        currentAura.transform.localRotation =
             Quaternion.identity;
-
-        // 全スクリプト停止
-        foreach (
-            MonoBehaviour mono in
-            currentCharacter.GetComponentsInChildren<MonoBehaviour>(true)
-        )
-        {
-            mono.enabled = false;
-        }
-
-        // 当たり判定停止
-        foreach (
-            Collider2D col in
-            currentCharacter.GetComponentsInChildren<Collider2D>(true)
-        )
-        {
-            col.enabled = false;
-        }
-
-        // Rigidbody停止
-        foreach (
-            Rigidbody2D rb in
-            currentCharacter.GetComponentsInChildren<Rigidbody2D>(true)
-        )
-        {
-            rb.simulated = false;
-        }
-
-        FitCharacterToTV();
     }
 
-    void FitCharacterToTV()
+    void UpdateAuraDirection()
     {
-        if (currentCharacter == null)
+        if (currentAura == null)
             return;
 
-        SpriteRenderer sr =
-            currentCharacter.GetComponentInChildren<SpriteRenderer>();
+        Vector3 scale =
+            currentAura.transform.localScale;
 
-        if (sr == null)
-            return;
-
-        Bounds b = sr.bounds;
-
-        float maxSize =
-            Mathf.Max(
-                b.size.x,
-                b.size.y
-            );
-
-        if (maxSize <= 0.01f)
-            return;
-
-        float scale =
-            targetDisplaySize / maxSize;
-
-        currentCharacter.transform.localScale =
-            Vector3.one * scale;
-    }
-
-    void UseSkill()
-    {
-        switch (currentMode)
-        {
-            case TVMode.Water:
-                WaterAttack();
-                break;
-
-            case TVMode.Spring:
-                SpringAttack();
-                break;
-
-            case TVMode.Gun:
-                GunAttack();
-                break;
-
-            case TVMode.Sword:
-                SwordAttack();
-                break;
-        }
-    }
-
-    void WaterAttack()
-    {
-        Debug.Log("TV Water");
-
-        DamageEnemy(
-            waterDamage,
-            waterForce,
-            5f
-        );
-    }
-
-    void SpringAttack()
-    {
-        Debug.Log("TV Spring");
-
-        DamageEnemy(
-            springDamage,
-            springForce,
-            12f
-        );
-    }
-
-    void GunAttack()
-    {
-        Debug.Log("TV Gun");
-
-        DamageEnemy(
-            gunDamage,
-            gunForce,
-            2f
-        );
-    }
-
-    void SwordAttack()
-    {
-        Debug.Log("TV Sword");
-
-        DamageEnemy(
-            swordDamage,
-            swordForce,
-            8f
-        );
-    }
-
-    void DamageEnemy(
-        int damage,
-        float force,
-        float upForce
-    )
-    {
-        float dir =
+        scale.x =
             player.IsFacingLeft()
-            ? -1f
-            : 1f;
+            ? -Mathf.Abs(scale.x)
+            : Mathf.Abs(scale.x);
 
-        Vector2 center =
-            (Vector2)transform.position +
-            new Vector2(
-                attackDistance * dir,
-                0f
-            );
-
-        Collider2D[] hits =
-            Physics2D.OverlapBoxAll(
-                center,
-                attackSize,
-                0f
-            );
-
-        foreach (Collider2D hit in hits)
-        {
-            Player_Health hp =
-                hit.GetComponentInParent<Player_Health>();
-
-            if (hp == null)
-                continue;
-
-            if (
-                hp.gameObject ==
-                transform.gameObject
-            )
-            {
-                continue;
-            }
-
-            hp.TakeDamage(damage);
-
-            Rigidbody2D rb =
-                hp.GetComponentInParent<Rigidbody2D>();
-
-            if (rb != null)
-            {
-                rb.linearVelocity =
-                    new Vector2(
-                        dir * force,
-                        upForce
-                    );
-            }
-        }
+        currentAura.transform.localScale =
+            scale;
     }
 
-    void UpdateFlip()
+    void Shoot()
     {
-        bool left =
-            player.IsFacingLeft();
+        if (bulletPrefabs == null)
+            return;
 
-        if (mySprite != null)
+        if (bulletPrefabs.Length == 0)
+            return;
+
+        Vector3 spawnPos;
+
+        if (shotPoint != null)
         {
-            mySprite.flipX = left;
+            spawnPos = shotPoint.position;
         }
-
-        if (currentCharacter != null)
+        else
         {
-            Vector3 scale =
-                currentCharacter.transform.localScale;
-
-            scale.x =
-                left
-                ? -Mathf.Abs(scale.x)
-                : Mathf.Abs(scale.x);
-
-            currentCharacter.transform.localScale =
-                scale;
-        }
-    }
-
-    void OnDrawGizmosSelected()
-    {
-        float dir = 1f;
-
-        if (player != null)
-        {
-            dir =
+            float dir =
                 player.IsFacingLeft()
                 ? -1f
                 : 1f;
+
+            spawnPos =
+                transform.position +
+                new Vector3(
+                    dir * 1.5f,
+                    0f,
+                    0f
+                );
         }
 
-        Vector2 center =
-            (Vector2)transform.position +
-            new Vector2(
-                attackDistance * dir,
-                0f
+        GameObject bullet =
+            Instantiate(
+                bulletPrefabs[currentIndex],
+                spawnPos,
+                Quaternion.identity
             );
 
-        Gizmos.color = Color.yellow;
+        if (player.IsFacingLeft())
+        {
+            Vector3 scale =
+                bullet.transform.localScale;
 
-        Gizmos.DrawWireCube(
-            center,
-            attackSize
-        );
+            scale.x =
+                -Mathf.Abs(scale.x);
+
+            bullet.transform.localScale =
+                scale;
+        }
     }
 }
