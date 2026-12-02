@@ -81,4 +81,16 @@ public class P_WaterCharge : MonoBehaviour
         auraObject.transform.localScale =
             Vector3.one * (1f + alpha);
     }
+
+    public void UseCharge(int amount)
+    {
+        auraCount -= amount;
+
+        if (auraCount < 0)
+        {
+            auraCount = 0;
+        }
+
+        UpdateAura();
+    }
 }

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4d8c72d4873aa72488dfbf16468e7aef
+guid: 37c62f61b666fd94dbe348afe08dd05a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 452459896013947448
-    second: tametyuu_0
+      213: -6593124974737380290
+    second: kazeshuriken2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: tametyuu_0
+      name: kazeshuriken2_0
       rect:
         serializedVersion: 2
-        x: 1050
-        y: 265
-        width: 799
-        height: 690
+        x: 4
+        y: 2
+        width: 45
+        height: 48
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8328501d0e5774600800000000000000
-      internalID: 452459896013947448
+      spriteID: e3ca50174c38084a0800000000000000
+      internalID: -6593124974737380290
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      tametyuu_0: 452459896013947448
+      kazeshuriken2_0: -6593124974737380290
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

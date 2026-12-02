@@ -990,7 +990,7 @@ MonoBehaviour:
   heatTime: 3
   explosionRadius: 3
   damage: 3000
-  explosionForce: 800
+  explosionForce: 1800
 --- !u!95 &6855630668413703607
 Animator:
   serializedVersion: 7
@@ -1045,9 +1045,9 @@ MonoBehaviour:
   consentAnimator: {fileID: 5204786852556423019}
   attackRadius: 2
   damage: 750
-  attackForce: 3
+  attackForce: 4
   launchY: 3
-  knockbackTime: 0.3
+  knockbackTime: 0.5
 --- !u!114 &8091690795329792076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1356,6 +1356,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6744268452414498668}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6494897174200375123}
   m_SourcePrefab: {fileID: 100100000, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
 --- !u!95 &5204786852556423019 stripped
 Animator:
@@ -1525,6 +1528,20 @@ MonoBehaviour:
   knockbackY: 4
   gravityRestoreTime: 0.15
   invincibleTime: 0.2
+--- !u!114 &6494897174200375123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8a69a8701603ea4e9672502350b53ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  reflectSpeed: 1000
+  reflectY: 100
 --- !u!1 &6448167047354634819 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 593383598756202912, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}

@@ -373,4 +373,18 @@ public class P_WaterServer : MonoBehaviour
             attackSize
         );
     }
+
+public bool UseWater(int amount)
+{
+    if (currentWater < amount)
+    {
+        return false;
+    }
+
+    currentWater -= amount;
+
+    UpdateTankImage();
+
+    return true;
+}
 }
