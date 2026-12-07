@@ -175,7 +175,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 10
-  damage: 200
+  damage: 90
   lifeTime: 1
   coolTime: 1
 --- !u!50 &3703207413955929381
@@ -281,4 +281,4 @@ MonoBehaviour:
   knockbackX: 3
   knockbackY: 2
   gravityRestoreTime: 0.15
-  invincibleTime: 0.2
+  invincibleTime: 0

@@ -799,7 +799,7 @@ MonoBehaviour:
   bulletPrefab: {fileID: 6110230035159055822, guid: 447a318491a77ba4eae7b021c60055d7, type: 3}
   shotPoint: {fileID: 8484660891881028519}
   coolTime: 0.5
-  throwPowerX: 0.5
+  throwPowerX: 0.25
   throwPowerY: -8
   useWater: 1
   waterCharge: {fileID: 758333240523406139}

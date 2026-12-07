@@ -731,7 +731,7 @@ MonoBehaviour:
   damage: 10
   force: 10
   attackUpForce: 1
-  consumeInterval: 0.21
+  consumeInterval: 0.19
   FanSE: {fileID: 1963943594615869438}
 --- !u!114 &8287403527120644248
 MonoBehaviour:
@@ -1233,7 +1233,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04347bae12188b54ca0f886d6ac3c070, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  power: 380
+  power: 376
   windEffect: {fileID: 0}
 --- !u!182 &4063291123390889134
 WindZone:
