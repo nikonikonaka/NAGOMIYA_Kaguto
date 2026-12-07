@@ -12,7 +12,7 @@ EditorBuildSettings:
     path: Assets/Nisimoto iori/Scenes/select.unity
     guid: 7b80f1ba5511dc841a7cfbdd2af70a66
   - enabled: 1
-    path: Assets/NAKAMURA_school/scene_10_15_kansei.unity
+    path: Assets/Nisimoto iori/Scenes/scene_10_15_kansei.unity
     guid: fe9987cc1d34ce141acdf5a9d464eaf9
   - enabled: 1
     path: Assets/NH_folder/Result.unity

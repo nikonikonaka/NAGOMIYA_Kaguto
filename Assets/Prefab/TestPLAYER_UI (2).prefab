@@ -986,10 +986,11 @@ MonoBehaviour:
   explosionImage: {fileID: 6325750828895776239}
   openedImage: {fileID: 1827080414513480320}
   player: {fileID: 7324337297019248683}
+  explosionSE: {fileID: 1236402807524294080}
   heatTime: 3
   explosionRadius: 3
   damage: 3000
-  explosionForce: 800
+  explosionForce: 1800
 --- !u!95 &6855630668413703607
 Animator:
   serializedVersion: 7
@@ -1040,12 +1041,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player: {fileID: 7324337297019248683}
   consentAnim: {fileID: 6448167047354634819}
+  mutiSE: {fileID: 3834141399254896216}
   consentAnimator: {fileID: 5204786852556423019}
   attackRadius: 2
   damage: 750
-  attackForce: 3
+  attackForce: 4
   launchY: 3
-  knockbackTime: 0.3
+  knockbackTime: 0.5
 --- !u!114 &8091690795329792076
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1108,7 +1110,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8597429736026469174}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f90adb01b6c51b442a109196ff16c505, type: 3}
   m_Name: 
@@ -1339,6 +1341,24 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 613858809735836475}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1727912830712748722}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8793808525281991765}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1916506447938727163}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8970430022279499120}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6744268452414498668}
+    - targetCorrespondingSourceObject: {fileID: 118614545228661298, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6494897174200375123}
   m_SourcePrefab: {fileID: 100100000, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
 --- !u!95 &5204786852556423019 stripped
 Animator:
@@ -1408,7 +1428,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5829071571256826321}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21e8ca3e917e3b24da1f9fc7d9e8ebf9, type: 3}
   m_Name: 
@@ -1434,6 +1454,94 @@ MonoBehaviour:
   attackBox: {fileID: 6678283729627033369}
   rightOffset: {x: -4, y: 0}
   leftOffset: {x: 4, y: 0}
+--- !u!114 &1727912830712748722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e05ee1f9a3a84c74e931cebec4337119, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knockbackX: 20
+  knockbackY: 5
+  knockbackTime: 0.3
+--- !u!114 &8793808525281991765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e05ee1f9a3a84c74e931cebec4337119, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knockbackX: 20
+  knockbackY: 5
+  knockbackTime: 0.3
+--- !u!114 &1916506447938727163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e535bb822528c4f41acfee6979fda397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knockbackX: 8
+  knockbackY: 2
+  damage: 10
+  owner: {fileID: 0}
+--- !u!114 &8970430022279499120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afa04478a5c05ce4f829bc369b66a227, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &6744268452414498668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 994c6bf3aff8fcc45a13e9494747720c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knockbackX: 12
+  knockbackY: 4
+  gravityRestoreTime: 0.15
+  invincibleTime: 0.2
+--- !u!114 &6494897174200375123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5829071571256826321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8a69a8701603ea4e9672502350b53ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  reflectSpeed: 1000
+  reflectY: 100
 --- !u!1 &6448167047354634819 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 593383598756202912, guid: 8963f8854304f064aadb2679c15e0fd2, type: 3}
@@ -1581,8 +1689,8 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: bd125d352756fe64995fdc56cf152c65, type: 3}
-  m_Resource: {fileID: 8300000, guid: bd125d352756fe64995fdc56cf152c65, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 2ee7a8443bd6e6d418c5539cf33fc7ae, type: 3}
+  m_Resource: {fileID: 8300000, guid: 2ee7a8443bd6e6d418c5539cf33fc7ae, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1

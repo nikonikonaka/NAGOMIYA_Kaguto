@@ -25,7 +25,6 @@ public class OptionManager : MonoBehaviour
         float savedBGM = PlayerPrefs.GetFloat("BGMVolume", 1f);
         float savedSE = PlayerPrefs.GetFloat("SEVolume", 1f);
 
-        bgmSource.volume = savedBGM;
         bgmSlider.value = savedBGM;
         seSlider.value = savedSE;
 
@@ -37,9 +36,7 @@ public class OptionManager : MonoBehaviour
 
     public void SetBGMVolume(float volume)
     {
-        bgmSource.volume = volume;
-        PlayerPrefs.SetFloat("BGMVolume", volume);
-        PlayerPrefs.Save();
+        BGMManager.Instance.SetVolume(volume);
     }
 
     public void SetSEVolume(float volume)

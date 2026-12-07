@@ -109,6 +109,8 @@ GameObject:
   - component: {fileID: 1239580833917401798}
   - component: {fileID: 1244572023128595271}
   - component: {fileID: 4249895005377382554}
+  - component: {fileID: -4664440242880991566}
+  - component: {fileID: 3320936656411555504}
   m_Layer: 0
   m_Name: TestPLAYER_UI (1)
   m_TagString: Player
@@ -247,7 +249,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 20
+  m_Mass: 50
   m_LinearDamping: 1
   m_AngularDamping: 1
   m_GravityScale: 1
@@ -351,7 +353,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8003463387337817301}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: da94efa42e1b80145969a28767d5bcd3, type: 3}
   m_Name: 
@@ -486,7 +488,7 @@ MonoBehaviour:
   auraObject: {fileID: 2676234909988975968}
   player: {fileID: 1749887882178338080}
   attackTime: 1
-  damage: 120
+  damage: 360
   baseSpeed: 15
   auraSpeed: 8
   maxAura: 10
@@ -494,7 +496,7 @@ MonoBehaviour:
   screwPowerX: 5
   screwPowerY: -1
   screwTime: 1
-  screwDamage: 200
+  screwDamage: 300
   spinSpeed: 1080
 --- !u!114 &1244572023128595271
 MonoBehaviour:
@@ -516,9 +518,34 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8003463387337817301}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f90adb01b6c51b442a109196ff16c505, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &-4664440242880991566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8003463387337817301}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7adcbcacd3ae4c748a12e8c8871512b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pushDistance: 1
+--- !u!114 &3320936656411555504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8003463387337817301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afa04478a5c05ce4f829bc369b66a227, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &8568547666805850315

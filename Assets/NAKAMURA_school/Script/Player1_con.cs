@@ -36,6 +36,8 @@ public class Player1_con : MonoBehaviour, IPlayerController
     private bool isGrounded;
     private bool joined = false;
 
+    private bool countdownLocked = false;//!!
+
     public GroundCheck groundCheck;
 
     Gamepad IPlayerController.myPad
@@ -80,6 +82,11 @@ public class Player1_con : MonoBehaviour, IPlayerController
         if (!joined || myPad == null)
             return;
 
+        if (countdownLocked)
+        {
+            moveInput = 0f;
+            return;
+        }//!!
 
         if (lockControl)
         {
@@ -89,7 +96,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
             if (lockTimer <= 0f)
             {
                 lockControl = false;
-                lockTimer = 0f;
+                lockTimer = 1f;
             }
 
             return;
@@ -163,11 +170,22 @@ public class Player1_con : MonoBehaviour, IPlayerController
         if (!joined || myPad == null)
             return;
 
+        if (countdownLocked)
+        {
+            moveInput = 0f;
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
+
         if (knockback)
         {
             Debug.Log("P1 knockback = TRUE");
 
-            lockControl = true;
+            if (!lockControl)
+            {
+                lockControl = true;
+            }
+
             lockTimer = 0.5f;
             knockback = false; // ‹­§‰ðœ
 
@@ -181,7 +199,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
         }
 
 
-      
+
 
         /*void FixedUpdate()
         {
@@ -189,6 +207,10 @@ public class Player1_con : MonoBehaviour, IPlayerController
             {
                 return;
             }*/
+
+
+    
+      
 
         // “Ëi’†
         if (isAttacking)
@@ -257,5 +279,15 @@ public class Player1_con : MonoBehaviour, IPlayerController
         lockControl = true;
         lockTimer = time;
         moveInput = 0f;
+    }
+
+    public void CountdownLock()
+    {
+        countdownLocked = true;
+    }
+
+    public void CountdownUnlock()
+    {
+        countdownLocked = false;
     }
 }

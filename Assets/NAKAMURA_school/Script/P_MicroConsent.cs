@@ -11,6 +11,8 @@ public class P_MicroConsent : MonoBehaviour
     [Header("コンセントアニメ")]
     public GameObject consentAnim;
 
+    public AudioSource mutiSE;
+
     [Header("Animator")]
     public Animator consentAnimator;
 
@@ -80,6 +82,13 @@ public class P_MicroConsent : MonoBehaviour
         if (consentAnim != null)
         {
             consentAnim.SetActive(true);
+        }
+
+        // SE再生
+        if (mutiSE != null)
+        {
+            mutiSE.Stop();
+            mutiSE.Play();
         }
 
         if (consentAnimator != null)

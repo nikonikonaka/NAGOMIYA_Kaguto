@@ -31,6 +31,9 @@ public class P_FanServer : MonoBehaviour
     [Header("ƒI[ƒ‰Á”ïŠÔŠu")]
     public float consumeInterval = 0.2f;
 
+    [Header("”š”­‰¹")]
+    public AudioSource FanSE;
+
     private bool attacking;
 
     private float attackDirection;
@@ -122,6 +125,13 @@ public class P_FanServer : MonoBehaviour
                 pos;
 
             waterAnim.SetActive(true);
+        }
+
+        // ”š”­‰¹
+        if (FanSE != null)
+        {
+            FanSE.Stop();
+            FanSE.Play();
         }
     }
 
