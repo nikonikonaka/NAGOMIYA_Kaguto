@@ -801,8 +801,9 @@ MonoBehaviour:
   coolTime: 0.5
   throwPowerX: 0.5
   throwPowerY: -6
+  useWater: 1
   waterCharge: {fileID: 758333240523406139}
-  consumeAura: -10
+  consumeAura: 25
 --- !u!1 &4561969430431875325
 GameObject:
   m_ObjectHideFlags: 0
