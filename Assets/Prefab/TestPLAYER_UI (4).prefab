@@ -209,9 +209,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e05ee1f9a3a84c74e931cebec4337119, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  knockbackX: 1
-  knockbackY: 1
-  knockbackTime: 0.09
+  knockbackX: 4
+  knockbackY: 2
+  knockbackTime: 0.2
 --- !u!1 &3898296107131600011
 GameObject:
   m_ObjectHideFlags: 0
