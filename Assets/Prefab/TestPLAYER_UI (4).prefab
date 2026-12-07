@@ -87,7 +87,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 21e8ca3e917e3b24da1f9fc7d9e8ebf9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  horizontalForce: 150
+  horizontalForce: 30
   verticalForce: 10
   bounceTime: 0.4
   bounceOnlyOnce: 1
@@ -209,9 +209,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e05ee1f9a3a84c74e931cebec4337119, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  knockbackX: 20
-  knockbackY: 10
-  knockbackTime: 0.3
+  knockbackX: 1
+  knockbackY: 1
+  knockbackTime: 0.09
 --- !u!1 &3898296107131600011
 GameObject:
   m_ObjectHideFlags: 0
@@ -1062,6 +1062,7 @@ GameObject:
   - component: {fileID: 6807695964266378724}
   - component: {fileID: 5107769169902056167}
   - component: {fileID: 3633612591195558086}
+  - component: {fileID: 1750900326095582908}
   m_Layer: 5
   m_Name: Boost
   m_TagString: Untagged
@@ -1198,6 +1199,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   boostTouchGround: 0
+--- !u!249 &1750900326095582908
+AreaEffector2D:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8895697629535827933}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_UseGlobalAngle: 0
+  m_ForceAngle: 90
+  m_ForceMagnitude: 30
+  m_ForceVariation: 0
+  m_ForceTarget: 0
+  m_Drag: 0
+  m_AngularDrag: 0
 --- !u!1 &9190245680513747823
 GameObject:
   m_ObjectHideFlags: 0
@@ -1274,7 +1295,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 452459896013947448, guid: 4d8c72d4873aa72488dfbf16468e7aef, type: 3}
+  m_Sprite: {fileID: 452459896013947448, guid: 1141ced84c6231f4fa1d0c7e966fdf56, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1282,7 +1303,7 @@ SpriteRenderer:
   m_Size: {x: 7.9930286, y: 6.9}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!1001 &575347627680992425
