@@ -24,6 +24,8 @@ public class P_GuncoolY : MonoBehaviour
     private SpriteRenderer sr;
 
     [SerializeField]
+    private bool useWater = true;
+    [SerializeField]
     private P_WaterCharge waterCharge;
 
     [SerializeField]
@@ -87,10 +89,16 @@ public class P_GuncoolY : MonoBehaviour
             return;
         }
 
-        if (!waterServer.UseWater(10))
+        if (useWater)
         {
-            Debug.Log("…•s‘«");
-            return;
+            if (waterServer == null)
+                return;
+
+            if (!waterServer.UseWater(consumeAura))
+            {
+                Debug.Log("…•s‘«");
+                return;
+            }
         }
 
         // ’e¶¬
