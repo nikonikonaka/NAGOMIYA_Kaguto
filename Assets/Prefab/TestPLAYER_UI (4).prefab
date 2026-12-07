@@ -32,7 +32,7 @@ Transform:
   m_GameObject: {fileID: 469153704162298817}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.7057383, w: 0.7084726}
-  m_LocalPosition: {x: -5.94, y: -0.79, z: 0.047018226}
+  m_LocalPosition: {x: -5.95, y: -1.3, z: 0.047018226}
   m_LocalScale: {x: -3.2251012, y: 2.7175097, z: 0.625}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -45,7 +45,7 @@ CapsuleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 469153704162298817}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -72,8 +72,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.4230992, y: -1.6243603}
-  m_Size: {x: 0.8344843, y: 3.3595319}
+  m_Offset: {x: -0.20044382, y: -1.097037}
+  m_Size: {x: 1.2797623, y: 5.1521664}
   m_Direction: 0
 --- !u!114 &4783878794400452391
 MonoBehaviour:
@@ -126,7 +126,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.1874826, y: -1.8233321}
+  m_Offset: {x: 0.093591005, y: -0.8779706}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -136,7 +136,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.6250348, y: 1.1741246}
+  m_Size: {x: 0.96442086, y: 3.0648477}
   m_EdgeRadius: 0
 --- !u!114 &1980209647620266033
 MonoBehaviour:
@@ -145,7 +145,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 469153704162298817}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e05ee1f9a3a84c74e931cebec4337119, type: 3}
   m_Name: 
@@ -176,14 +176,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 469153704162298817}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e535bb822528c4f41acfee6979fda397, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  knockbackX: 8
-  knockbackY: 2
-  damage: 10
+  knockbackX: 2
+  knockbackY: 1
+  damage: 50
   owner: {fileID: 3898296107131600011}
 --- !u!114 &5838021520074360861
 MonoBehaviour:
@@ -192,13 +192,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 469153704162298817}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 21e8ca3e917e3b24da1f9fc7d9e8ebf9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  horizontalForce: 15
-  verticalForce: 10
+  horizontalForce: 2
+  verticalForce: 1
   bounceTime: 0.4
   bounceOnlyOnce: 1
 --- !u!1 &3898296107131600011
@@ -729,9 +729,9 @@ MonoBehaviour:
   attackOffset: {x: 1.5, y: 0}
   attackSize: {x: 1, y: 1.5}
   damage: 10
-  force: 3
+  force: 10
   attackUpForce: 1
-  consumeInterval: 0.18
+  consumeInterval: 0.21
   FanSE: {fileID: 1963943594615869438}
 --- !u!114 &8287403527120644248
 MonoBehaviour:
@@ -753,7 +753,7 @@ MonoBehaviour:
   groundCheckDepth: 0.08
   auraObject: {fileID: 9190245680513747823}
   maxAura: 10
-  cooldownDuration: 6
+  cooldownDuration: 5
 --- !u!114 &1716277713402649286
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -952,6 +952,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   player1: {fileID: 5812798291750653614}
   player2: {fileID: 0}
+--- !u!1 &6020408292304575876
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 619003349981985729}
+  m_Layer: 0
+  m_Name: Particle System 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &619003349981985729
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6020408292304575876}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 4.4052863, y: 1.4619884, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7543768228556795112}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8748953192240377234
 GameObject:
   m_ObjectHideFlags: 0
@@ -1051,6 +1082,8 @@ GameObject:
   - component: {fileID: 6807695964266378724}
   - component: {fileID: 5107769169902056167}
   - component: {fileID: 3633612591195558086}
+  - component: {fileID: 8584876749887195561}
+  - component: {fileID: 4063291123390889134}
   m_Layer: 5
   m_Name: Boost
   m_TagString: Untagged
@@ -1070,7 +1103,8 @@ Transform:
   m_LocalPosition: {x: -0.581, y: -17.632, z: 0}
   m_LocalScale: {x: -1.1156809, y: 4.096437, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 619003349981985729}
   m_Father: {fileID: 4448132527917564680}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6807695964266378724
@@ -1158,11 +1192,11 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 2.5194833}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1172,7 +1206,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.27, y: 8.38}
+  m_Size: {x: 8.27, y: 3.3410325}
   m_EdgeRadius: 0
 --- !u!114 &3633612591195558086
 MonoBehaviour:
@@ -1187,6 +1221,34 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   boostTouchGround: 0
+--- !u!114 &8584876749887195561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8895697629535827933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04347bae12188b54ca0f886d6ac3c070, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  power: 380
+  windEffect: {fileID: 0}
+--- !u!182 &4063291123390889134
+WindZone:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8895697629535827933}
+  m_Enabled: 1
+  m_Mode: 0
+  m_Radius: 20
+  m_WindMain: 1
+  m_WindTurbulence: 1
+  m_WindPulseMagnitude: 0.5
+  m_WindPulseFrequency: 0.01
 --- !u!1 &9190245680513747823
 GameObject:
   m_ObjectHideFlags: 0
