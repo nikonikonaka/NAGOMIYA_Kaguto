@@ -710,7 +710,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bulletPrefab: {fileID: 5210811331865113822, guid: 762f0eead6643a14fa3c5cd5ebcbe0c5, type: 3}
   shotPoint: {fileID: 6409331130909634118}
-  coolTime: 1.5
+  coolTime: 1.2
 --- !u!114 &6171700700303275220
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -769,12 +769,12 @@ MonoBehaviour:
   defaultImage: {fileID: 0}
   plugImage: {fileID: 4107579854163475819}
   player: {fileID: 5812798291750653614}
-  damage: 500
+  damage: 600
   attackDistance: 3
   attackSize: {x: 1.5, y: 1.5}
   attackOffset: {x: 1, y: 0}
   knockBackX: 15
-  knockBackY: 5
+  knockBackY: 10
   activeTime: 0.5
 --- !u!114 &6198060550579831243
 MonoBehaviour:
@@ -1637,7 +1637,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.1940593}
+  m_Offset: {x: 0, y: -0.21851152}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1647,7 +1647,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.2, y: 0.111881405}
+  m_Size: {x: 0.2, y: 0.06297694}
   m_EdgeRadius: 0
 --- !u!114 &561882100579167236
 MonoBehaviour:

@@ -278,7 +278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 994c6bf3aff8fcc45a13e9494747720c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  knockbackX: 3
-  knockbackY: 2
+  knockbackX: 5
+  knockbackY: 2.5
   gravityRestoreTime: 0.15
   invincibleTime: 0

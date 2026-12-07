@@ -355,7 +355,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.14877987, y: 4.514286}
+  m_Offset: {x: 0.14877987, y: 1.5036747}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -365,7 +365,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.452566, y: 6.7290993}
+  m_Size: {x: 5.452566, y: 12.750322}
   m_EdgeRadius: 0
 --- !u!50 &6732772983554263046
 Rigidbody2D:
@@ -1419,7 +1419,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.044716835, y: -2.64268}
+  m_Offset: {x: 0.044716835, y: -6.3533998}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1429,7 +1429,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.382209, y: 10.099543}
+  m_Size: {x: 5.382209, y: 2.6781034}
   m_EdgeRadius: 0
 --- !u!114 &9121677615411104327
 MonoBehaviour:
@@ -1446,7 +1446,7 @@ MonoBehaviour:
   maxHealth: 10000
   healthBar: {fileID: 0}
   damageReduce: 1
-  reduceRate: 0.29999998
+  reduceRate: 0.145
 --- !u!1 &7615068386234434054
 GameObject:
   m_ObjectHideFlags: 0
@@ -1631,19 +1631,19 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3489212894202511223, guid: c8db37ec7aae94c4d81c5a8479801acb, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.5239505
+      value: 1.8909543
       objectReference: {fileID: 0}
     - target: {fileID: 3489212894202511223, guid: c8db37ec7aae94c4d81c5a8479801acb, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2.203835
+      value: 1.9034479
       objectReference: {fileID: 0}
     - target: {fileID: 3489212894202511223, guid: c8db37ec7aae94c4d81c5a8479801acb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -10.19
+      value: -12.231
       objectReference: {fileID: 0}
     - target: {fileID: 3489212894202511223, guid: c8db37ec7aae94c4d81c5a8479801acb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.1
+      value: 0.119
       objectReference: {fileID: 0}
     - target: {fileID: 3489212894202511223, guid: c8db37ec7aae94c4d81c5a8479801acb, type: 3}
       propertyPath: m_LocalPosition.z
