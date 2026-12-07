@@ -739,7 +739,7 @@ MonoBehaviour:
   waterAnim: {fileID: 8895697629535827933}
   attackOffset: {x: 1.5, y: 0}
   attackSize: {x: 3, y: 5}
-  damage: 1000
+  damage: 1
   force: 35
   attackUpForce: 3
   consumeInterval: 0.18
@@ -1061,7 +1061,6 @@ GameObject:
   - component: {fileID: 7543768228556795112}
   - component: {fileID: 6807695964266378724}
   - component: {fileID: 5107769169902056167}
-  - component: {fileID: 7387765806552964858}
   - component: {fileID: 3633612591195558086}
   m_Layer: 5
   m_Name: Boost
@@ -1186,22 +1185,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 8.27, y: 8.38}
   m_EdgeRadius: 0
---- !u!114 &7387765806552964858
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8895697629535827933}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f20f728d9d6d4324dbc578883f4c02e5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  maxHealth: 0
-  healthBar: {fileID: 0}
-  damageReduce: 1
-  reduceRate: 0
 --- !u!114 &3633612591195558086
 MonoBehaviour:
   m_ObjectHideFlags: 0
