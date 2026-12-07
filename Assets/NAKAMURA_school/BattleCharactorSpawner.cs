@@ -96,6 +96,15 @@ public class BattleCharacterSpawner : MonoBehaviour
         {
             hp2.SetHealthBar(player2HealthBar);
         }
+
+        // カウントダウン開始                                !!
+        CountdownManager countdown =
+            FindFirstObjectByType<CountdownManager>();
+
+        if (countdown != null)
+        {
+            countdown.StartCountdown();
+        }
     }
 
     void SetupPlayer(

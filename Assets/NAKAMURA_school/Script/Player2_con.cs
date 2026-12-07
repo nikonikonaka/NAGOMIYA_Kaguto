@@ -45,6 +45,8 @@ public class Player2_con : MonoBehaviour, IPlayerController
     private float moveInput;
     private bool isGrounded;
 
+    private bool countdownLocked = false;//!!
+
     public GroundCheck groundCheck;
     Gamepad IPlayerController.myPad
     {
@@ -82,6 +84,12 @@ public class Player2_con : MonoBehaviour, IPlayerController
     {
         if (!joined || myPad == null)
             return;
+
+        if (countdownLocked)
+        {
+            moveInput = 0f;
+            return;
+        }//!!
 
         if (lockControl)
         {
@@ -141,6 +149,13 @@ public class Player2_con : MonoBehaviour, IPlayerController
     {
         if (!joined || myPad == null)
             return;
+
+        if (countdownLocked)
+        {
+            moveInput = 0f;
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
 
         //ノックバック中
         if (knockback)
@@ -231,6 +246,16 @@ public class Player2_con : MonoBehaviour, IPlayerController
         lockControl = true;
         lockTimer = time;
         moveInput = 0f;
+    }
+
+    public void CountdownLock()
+    {
+        countdownLocked = true;
+    }
+
+    public void CountdownUnlock()
+    {
+        countdownLocked = false;
     }
 }
 /*using UnityEngine;  //2026 10 19  
