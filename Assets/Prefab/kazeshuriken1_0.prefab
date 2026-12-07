@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 3703207413955929381}
   - component: {fileID: 4959131933834389146}
   - component: {fileID: -2536866048226355300}
+  - component: {fileID: 4163057701316709492}
   m_Layer: 6
   m_Name: kazeshuriken1_0
   m_TagString: Untagged
@@ -174,7 +175,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 10
-  damage: 100
+  damage: 200
   lifeTime: 1
   coolTime: 1
 --- !u!50 &3703207413955929381
@@ -265,3 +266,19 @@ MonoBehaviour:
   knockbackForce: 100
   knockbackY: 30
   minSpeed: 40
+--- !u!114 &4163057701316709492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8317194246559782451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 994c6bf3aff8fcc45a13e9494747720c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knockbackX: 3
+  knockbackY: 2
+  gravityRestoreTime: 0.15
+  invincibleTime: 0.2

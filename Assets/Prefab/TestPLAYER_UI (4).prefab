@@ -780,7 +780,7 @@ MonoBehaviour:
   defaultImage: {fileID: 0}
   plugImage: {fileID: 4107579854163475819}
   player: {fileID: 5812798291750653614}
-  damage: 600
+  damage: 700
   attackDistance: 3
   attackSize: {x: 1.5, y: 1.5}
   attackOffset: {x: 0, y: 0}
@@ -1078,8 +1078,8 @@ Transform:
   m_GameObject: {fileID: 8895697629535827933}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 15.124425, y: -9.693129, z: 0}
-  m_LocalScale: {x: -4.914894, y: 5.988943, z: 1}
+  m_LocalPosition: {x: -0.581, y: -17.632, z: 0}
+  m_LocalScale: {x: -1.1156809, y: 4.096437, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4448132527917564680}
@@ -1503,6 +1503,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6259878664988602697, guid: 0cf9605193504774d8b41aa0352b9bfa, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1752368672257610007}
+    - targetCorrespondingSourceObject: {fileID: 6259878664988602697, guid: 0cf9605193504774d8b41aa0352b9bfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1034029715521690930}
   m_SourcePrefab: {fileID: 100100000, guid: 0cf9605193504774d8b41aa0352b9bfa, type: 3}
 --- !u!4 &934439950243807276 stripped
 Transform:
@@ -1621,3 +1624,18 @@ MonoBehaviour:
   player: {fileID: 5812798291750653614}
   groundCheck: {fileID: 6158263108647045342}
   airLength: 4
+--- !u!114 &1034029715521690930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4107579854163475819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e05ee1f9a3a84c74e931cebec4337119, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  knockbackX: 20
+  knockbackY: 5
+  knockbackTime: 0.3

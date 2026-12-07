@@ -800,7 +800,7 @@ MonoBehaviour:
   shotPoint: {fileID: 8484660891881028519}
   coolTime: 0.5
   throwPowerX: 0.5
-  throwPowerY: -6
+  throwPowerY: -8
   useWater: 1
   waterCharge: {fileID: 758333240523406139}
   consumeAura: 25
