@@ -20,6 +20,10 @@ public class CharacterSelectPreview : MonoBehaviour
     private GameObject player1Preview;
     private GameObject player2Preview;
 
+    [Header("決定表示")]
+    public GameObject player1ReadyText;
+    public GameObject player2ReadyText;
+
     private int player1Index = 0;
     private int player2Index = 1;
 
@@ -57,6 +61,13 @@ public class CharacterSelectPreview : MonoBehaviour
 
         ShowPlayer1();
         ShowPlayer2();
+
+        // 決定表示を最初は隠す
+        if (player1ReadyText != null)
+            player1ReadyText.SetActive(false);
+
+        if (player2ReadyText != null)
+            player2ReadyText.SetActive(false);
     }
 
     void Update()
@@ -85,10 +96,16 @@ public class CharacterSelectPreview : MonoBehaviour
         if (player1Confirmed)
             return;
 
-        // Aボタンで1P決定
         if (pad.buttonSouth.wasPressedThisFrame)
         {
             player1Confirmed = true;
+
+            if (player1ReadyText != null)
+                player1ReadyText.SetActive(true);
+
+            if (SEManager.Instance != null)
+                SEManager.Instance.PlayConfirm();
+
             Debug.Log("1P キャラクター決定！");
             return;
         }
@@ -115,10 +132,16 @@ public class CharacterSelectPreview : MonoBehaviour
         if (player2Confirmed)
             return;
 
-        // Aボタンで2P決定
         if (pad.buttonSouth.wasPressedThisFrame)
         {
             player2Confirmed = true;
+
+            if (player2ReadyText != null)
+                player2ReadyText.SetActive(true);
+
+            if (SEManager.Instance != null)
+                SEManager.Instance.PlayConfirm();
+
             Debug.Log("2P キャラクター決定！");
             return;
         }
