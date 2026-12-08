@@ -588,8 +588,8 @@ MonoBehaviour:
   waterCost: 10
   attackTime: 0.6
   waterOffset: {x: 10, y: 0}
-  attackOffset: {x: 1.5, y: 0}
-  attackSize: {x: 3, y: 1.5}
+  attackOffset: {x: 2, y: 0}
+  attackSize: {x: 4, y: 1.5}
   minDamage: 20
   maxDamage: 1000
   minForce: 10
@@ -656,7 +656,7 @@ MonoBehaviour:
   dashSpeed: 6
   dashTime: 1
   attackDamage: 10
-  dashSE: {fileID: 0}
+  dashSE: {fileID: 8300000, guid: 4157a710e90860245bb69e05bd5009ea, type: 3}
   knockback: 0
   lockControl: 0
   groundCheck: {fileID: 0}

@@ -281,7 +281,7 @@ MonoBehaviour:
   dashSpeed: 12
   dashTime: 1
   attackDamage: 227
-  dashSE: {fileID: 8300000, guid: 29d3ebd82f6ba5f47b7817adcb72fbd4, type: 3}
+  dashSE: {fileID: 8300000, guid: 4157a710e90860245bb69e05bd5009ea, type: 3}
   knockback: 0
   lockControl: 0
   groundCheck: {fileID: 0}
@@ -486,6 +486,7 @@ MonoBehaviour:
   defaultImage: {fileID: 8003463387337817301}
   spinImage: {fileID: 1896604078079261356}
   auraObject: {fileID: 2676234909988975968}
+  audioSource: {fileID: 3506525533373145731}
   player: {fileID: 1749887882178338080}
   attackTime: 1
   damage: 360

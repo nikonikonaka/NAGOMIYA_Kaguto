@@ -115,6 +115,11 @@ public class Player1_con : MonoBehaviour, IPlayerController
 
             isGrounded = false;
             airDashUsed = false;
+            // 地上
+            if (isGrounded || IsGroundedPure())
+            {
+                audioSource.PlayOneShot(dashSE);
+            }
         }
 
         // Bボタンで突進
@@ -198,15 +203,13 @@ public class Player1_con : MonoBehaviour, IPlayerController
             return;
         }
 
-
-
-
         /*void FixedUpdate()
         {
             if (!joined || myPad == null)
             {
                 return;
             }*/
+
 
 
     
