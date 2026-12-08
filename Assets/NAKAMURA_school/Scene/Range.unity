@@ -1995,7 +1995,7 @@ SpriteRenderer:
   m_Size: {x: 7.9930286, y: 6.9}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
 --- !u!4 &1934507506
@@ -2150,6 +2150,63 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!1001 &799669447122897014
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.2913
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.381
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114702646011315406, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1841853456545646106, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
+      propertyPath: m_Name
+      value: Damage_effect
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
 --- !u!1001 &5932285885130087832
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2288,3 +2345,4 @@ SceneRoots:
   - {fileID: 1934507506}
   - {fileID: 1496431001}
   - {fileID: 351964550}
+  - {fileID: 799669447122897014}

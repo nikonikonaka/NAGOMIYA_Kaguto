@@ -19,6 +19,11 @@ public class Player2_con : MonoBehaviour, IPlayerController
     [Header("SE")]
     public AudioClip dashSE;
 
+    [Header("SE")]
+    [SerializeField] private AudioClip landingSE;
+
+    private bool wasGrounded;
+
     [HideInInspector]
     public bool knockback = false;
 
@@ -47,6 +52,8 @@ public class Player2_con : MonoBehaviour, IPlayerController
 
     private bool countdownLocked = false;//!!
 
+    private bool jumped = false;
+
     public GroundCheck groundCheck;
     Gamepad IPlayerController.myPad
     {
@@ -65,6 +72,9 @@ public class Player2_con : MonoBehaviour, IPlayerController
         {
             rb.linearVelocity = Vector2.zero;
         }
+
+        wasGrounded =
+    IsGrounded();
     }
 
     public void SetPad(Gamepad pad)
@@ -111,7 +121,7 @@ public class Player2_con : MonoBehaviour, IPlayerController
         //ジャンプ
         if (
             myPad.buttonSouth.wasPressedThisFrame &&
-            isGrounded
+         isGrounded
         )
         {
             rb.linearVelocity =
@@ -123,13 +133,11 @@ public class Player2_con : MonoBehaviour, IPlayerController
             isGrounded = false;
             airDashUsed = false;
 
-            // 地上
-            if (isGrounded || IsGroundedPure())
-            {
-                audioSource.PlayOneShot(dashSE);
-            }
+            jumped = true; // ジャンプした
+            wasGrounded = false;  // ←追加
+            return;   // このフレームでは着地判定しない
         }
-
+  
         //向き
         if (moveInput > 0.1f)
         {
@@ -139,8 +147,33 @@ public class Player2_con : MonoBehaviour, IPlayerController
         {
             sr.flipX = true;
         }
+       
+        /*bool groundedNow = IsGrounded();
+
+        if (jumped && !wasGrounded && groundedNow)
+        {
+            if (audioSource != null && landingSE != null)
+            {
+              //  audioSource.PlayOneShot(landingSE);
+            }
+
+            jumped = false;
+        }
+
+        wasGrounded = groundedNow;*/
     }
 
+    void OnCollisionEnter2D(Collision2D col)
+    {
+        if (col.gameObject.CompareTag("Ground"))
+        {
+            if (jumped)
+            {
+                audioSource.PlayOneShot(landingSE);
+                jumped = false;
+            }
+        }
+    }
     public bool IsFacingLeft()
     {
         return sr != null && sr.flipX;

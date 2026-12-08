@@ -3,6 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using System.Collections;
 
 public class Player_Health : MonoBehaviour
 {
@@ -21,8 +22,12 @@ public class Player_Health : MonoBehaviour
     [Range(0f, 1f)]
     public float reduceRate = 0.5f;
 
- 
+    [Header("SE")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip damageSE;
 
+    [Header("ダメージエフェクト")]
+    [SerializeField] private GameObject damageEffectPrefab;
     void Start()
     {
         currentHealth = maxHealth;
@@ -54,6 +59,22 @@ public class Player_Health : MonoBehaviour
             );
         }
 
+        // ダメージSE
+        if (audioSource != null && damageSE != null)
+        {
+            audioSource.PlayOneShot(damageSE);
+        }
+
+        // ダメージエフェクト
+        if (damageEffectPrefab != null)
+        {
+            Instantiate(
+                damageEffectPrefab,
+                transform.position,
+                Quaternion.identity
+            );
+        }
+
         currentHealth -= damage;
 
         if (currentHealth < 0)
@@ -73,7 +94,7 @@ public class Player_Health : MonoBehaviour
 
         if (currentHealth <= 0)
         {
-            KO();
+            StartCoroutine(KO());
         }
     }
 
@@ -86,46 +107,89 @@ public class Player_Health : MonoBehaviour
         }
     }
 
-    void KO()
+    IEnumerator KO()
     {
         Debug.Log(gameObject.name + " KO!");
 
-        Player1_con p1p =
-            GetComponent<Player1_con>();
+        // 操作停止
+        Player1_con p1p = GetComponent<Player1_con>();
+        if (p1p != null) p1p.enabled = false;
 
-        if (p1p != null)
-            p1p.enabled = false;
+        Player2_con p2p = GetComponent<Player2_con>();
+        if (p2p != null) p2p.enabled = false;
 
-        Player2_con p2p =
-            GetComponent<Player2_con>();
+        // 当たり判定をすり抜け
+        Collider2D col = GetComponent<Collider2D>();
+        if (col != null)
+            col.isTrigger = true;
 
-        if (p2p != null)
-            p2p.enabled = false;
+        // 吹っ飛ばし
+        Rigidbody2D rb = GetComponent<Rigidbody2D>();
 
-        if (GetComponent<Player1_con>() != null)
+        if (rb != null)
         {
-            CharacterData data =
-                FindObjectsOfType<CharacterData>()
-                .First(x => x.gameObject != gameObject);
+            float dir =
+                transform.position.x <
+                Camera.main.transform.position.x
+                ? -1f : 1f;
 
-            GameResultData.winnerSprite =
-                data.resultSprite;
-        }
-        else if (GetComponent<Player2_con>() != null)
-        {
-            CharacterData data =
-                FindObjectsOfType<CharacterData>()
-                .First(x => x.gameObject != gameObject);
-
-            GameResultData.winnerSprite =
-                data.resultSprite;
+            rb.gravityScale = 0f;
+            rb.linearVelocity =
+                new Vector2(dir * 30f, 10f);
         }
 
-        maxHealth = 10000;
+        // 勝者設定
+        CharacterData data =
+            FindObjectsOfType<CharacterData>()
+            .First(x => x.gameObject != gameObject);
+
+        GameResultData.winnerSprite =
+            data.resultSprite;
+
+        yield return new WaitForSeconds(2f);
 
         SceneManager.LoadScene("Result");
     }
+    /*  void KO()
+      {
+          Debug.Log(gameObject.name + " KO!");
 
+          Player1_con p1p =
+              GetComponent<Player1_con>();
+
+          if (p1p != null)
+              p1p.enabled = false;
+
+          Player2_con p2p =
+              GetComponent<Player2_con>();
+
+          if (p2p != null)
+              p2p.enabled = false;
+
+          if (GetComponent<Player1_con>() != null)
+          {
+              CharacterData data =
+                  FindObjectsOfType<CharacterData>()
+                  .First(x => x.gameObject != gameObject);
+
+              GameResultData.winnerSprite =
+                  data.resultSprite;
+          }
+          else if (GetComponent<Player2_con>() != null)
+          {
+              CharacterData data =
+                  FindObjectsOfType<CharacterData>()
+                  .First(x => x.gameObject != gameObject);
+
+              GameResultData.winnerSprite =
+                  data.resultSprite;
+          }
+
+          maxHealth = 10000;
+
+          SceneManager.LoadScene("Result");
+      }
+    */
     public void Heal(int amount)
     {
         currentHealth += amount;

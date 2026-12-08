@@ -15,6 +15,12 @@ public class Player1_con : MonoBehaviour, IPlayerController
 
     [Header("SE")]
     public AudioClip dashSE;
+
+    [Header("SE")]
+    [SerializeField] private AudioClip landingSE;
+
+    private bool wasGrounded;
+
     [HideInInspector]
     public bool knockback = false;
 
@@ -38,6 +44,8 @@ public class Player1_con : MonoBehaviour, IPlayerController
 
     private bool countdownLocked = false;//!!
 
+    private bool jumped = false;
+
     public GroundCheck groundCheck;
 
     Gamepad IPlayerController.myPad
@@ -59,6 +67,8 @@ public class Player1_con : MonoBehaviour, IPlayerController
         {
             rb.linearVelocity = Vector2.zero;
         }
+
+        wasGrounded = IsGrounded();
     }
 
     // Joycon.cs から1P用コントローラーを受け取る
@@ -106,7 +116,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
         moveInput = myPad.leftStick.x.ReadValue();
 
         // ジャンプ
-        if (myPad.buttonSouth.wasPressedThisFrame && isGrounded)
+        if (myPad.buttonSouth.wasPressedThisFrame && isGrounded )
         {
             rb.linearVelocity = new Vector2(
                 rb.linearVelocity.x,
@@ -115,11 +125,11 @@ public class Player1_con : MonoBehaviour, IPlayerController
 
             isGrounded = false;
             airDashUsed = false;
-            // 地上
-            if (isGrounded || IsGroundedPure())
-            {
-                audioSource.PlayOneShot(dashSE);
-            }
+
+            jumped = true; // ジャンプした
+
+            wasGrounded = false;  // ←追加
+            return;   // このフレームでは着地判定しない
         }
 
         // Bボタンで突進
@@ -159,6 +169,22 @@ public class Player1_con : MonoBehaviour, IPlayerController
         {
             sr.flipX = true;
         }
+
+        // 着地SE
+        /*bool groundedNow =
+    IsGrounded() || IsGroundedPure();
+
+        if (jumped && !wasGrounded && groundedNow)
+        {
+            if (audioSource != null && landingSE != null)
+            {
+              //  audioSource.PlayOneShot(landingSE);
+            }
+
+            jumped = false;
+        }
+
+        wasGrounded = groundedNow;*/
     }
 
     public bool IsFacingLeft()
@@ -210,11 +236,6 @@ public class Player1_con : MonoBehaviour, IPlayerController
                 return;
             }*/
 
-
-
-    
-      
-
         // 突進中
         if (isAttacking)
         {
@@ -264,6 +285,17 @@ public class Player1_con : MonoBehaviour, IPlayerController
         }
 
         isGrounded = false;
+    }
+    void OnCollisionEnter2D(Collision2D col)
+    {
+        if (col.gameObject.CompareTag("Ground"))
+        {
+            if (jumped)
+            {
+                audioSource.PlayOneShot(landingSE);
+                jumped = false;
+            }
+        }
     }
 
     public bool IsGroundedPure()

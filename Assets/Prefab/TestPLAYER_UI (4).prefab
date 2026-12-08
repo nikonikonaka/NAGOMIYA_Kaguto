@@ -449,6 +449,9 @@ MonoBehaviour:
   healthBar: {fileID: 0}
   damageReduce: 0
   reduceRate: 0.5
+  audioSource: {fileID: 1963943594615869438}
+  damageSE: {fileID: 8300000, guid: 29d3ebd82f6ba5f47b7817adcb72fbd4, type: 3}
+  damageEffectPrefab: {fileID: 1841853456545646106, guid: 3b5f8a618f19f6549b4867f77876e948, type: 3}
 --- !u!114 &6275201186028098755
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -651,6 +654,7 @@ MonoBehaviour:
   dashTime: 1
   attackDamage: 10
   dashSE: {fileID: 8300000, guid: 4157a710e90860245bb69e05bd5009ea, type: 3}
+  landingSE: {fileID: 8300000, guid: 4157a710e90860245bb69e05bd5009ea, type: 3}
   knockback: 0
   lockControl: 0
   groundCheck: {fileID: 6158263108647045342}
