@@ -122,6 +122,12 @@ public class Player2_con : MonoBehaviour, IPlayerController
 
             isGrounded = false;
             airDashUsed = false;
+
+            // ínè„
+            if (isGrounded || IsGroundedPure())
+            {
+                audioSource.PlayOneShot(dashSE);
+            }
         }
 
         //å¸Ç´

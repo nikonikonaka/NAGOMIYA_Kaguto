@@ -650,7 +650,7 @@ MonoBehaviour:
   dashSpeed: 6
   dashTime: 1
   attackDamage: 10
-  dashSE: {fileID: 0}
+  dashSE: {fileID: 8300000, guid: 4157a710e90860245bb69e05bd5009ea, type: 3}
   knockback: 0
   lockControl: 0
   groundCheck: {fileID: 6158263108647045342}
