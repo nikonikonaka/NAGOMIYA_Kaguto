@@ -231,6 +231,7 @@ GameObject:
   - component: {fileID: 8287403527120644248}
   - component: {fileID: 1716277713402649286}
   - component: {fileID: 6198060550579831243}
+  - component: {fileID: 8489881676037068769}
   m_Layer: 4
   m_Name: TestPLAYER_UI (4)
   m_TagString: Player
@@ -775,7 +776,7 @@ MonoBehaviour:
   player: {fileID: 5812798291750653614}
   damage: 600
   attackDistance: 3
-  attackSize: {x: 1.5, y: 1.5}
+  attackSize: {x: 2, y: 1.5}
   attackOffset: {x: 1, y: 0}
   knockBackX: 15
   knockBackY: 10
@@ -787,7 +788,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3898296107131600011}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 83f3419bb30b0f44a9325342c9d44f46, type: 3}
   m_Name: 
@@ -795,6 +796,28 @@ MonoBehaviour:
   bulletPrefab: {fileID: 8317194246559782451, guid: a4a7923cac76f9343838e95f62edf35f, type: 3}
   shotPoint: {fileID: 6409331130909634118}
   coolTime: 0.2
+  throwPowerX: 4
+  throwPowerY: -2
+  useWater: 0
+  waterCharge: {fileID: 0}
+  consumeAura: 10
+--- !u!114 &8489881676037068769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3898296107131600011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f1206eb0421514f89def4e6bf7206e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bulletPrefab: {fileID: 8317194246559782451, guid: a4a7923cac76f9343838e95f62edf35f, type: 3}
+  shotPoint: {fileID: 183140469497889158}
+  coolTime: 0.5
+  burstCount: 3
+  burstInterval: 0.1
   throwPowerX: 4
   throwPowerY: -2
   useWater: 0

@@ -10,7 +10,7 @@ public class BlowAway : MonoBehaviour
     public float knockbackY = 5f;
 
     [Header("S‘©ŠÔ")]
-    public float knockbackTime = 0.3f;
+    public float knockbackTime = 0.1f;
 
     private HashSet<PlayerKnockback> activeTargets =
         new HashSet<PlayerKnockback>();

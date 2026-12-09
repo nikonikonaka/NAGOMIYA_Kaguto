@@ -106,7 +106,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
             if (lockTimer <= 0f)
             {
                 lockControl = false;
-                lockTimer = 1f;
+                lockTimer = 0.1f;
             }
 
             return;
@@ -217,7 +217,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
                 lockControl = true;
             }
 
-            lockTimer = 0.5f;
+            lockTimer = 0.1f;
             knockback = false; // ‹­§‰ðœ
 
             return;
