@@ -217,7 +217,7 @@ public class Player1_con : MonoBehaviour, IPlayerController
                 lockControl = true;
             }
 
-            lockTimer = 0.1f;
+            lockTimer = 0.5f;
             knockback = false; // ‹­§‰ğœ
 
             return;

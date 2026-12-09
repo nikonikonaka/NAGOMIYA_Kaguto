@@ -1260,7 +1260,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04347bae12188b54ca0f886d6ac3c070, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  power: 376
+  power: 380
   windEffect: {fileID: 0}
 --- !u!182 &4063291123390889134
 WindZone:

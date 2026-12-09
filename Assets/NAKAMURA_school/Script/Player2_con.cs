@@ -109,7 +109,7 @@ public class Player2_con : MonoBehaviour, IPlayerController
             if (lockTimer <= 0f)
             {
                 lockControl = false;
-                lockTimer = 0.1f;
+                lockTimer = 0.5f;
             }
 
             return;
