@@ -252,8 +252,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -325}
-  m_SizeDelta: {x: 370, y: 25}
+  m_AnchoredPosition: {x: -22.5, y: -324.666}
+  m_SizeDelta: {x: 445, y: 24.331}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &151594084
 GameObject:
@@ -868,16 +868,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   characterInfos:
   - characterName: "\u30B2\u30FC\u30DF\u30F3\u30B0\u30C1\u30A7\u30A2"
-    description: 
+    description: "\u30B8\u30E3\u30F3\u30D7\uFF1AA\n\u6E9C\u3081\uFF1AX\n\u30B9\u30D4\u30F3\uFF1AB\n\u30B9\u30D4\u30F3\u30C0\u30C3\u30B7\u30E5\uFF1AB\uFF0B\u2190or\u2192\n\u56DE\u8EE2\u653B\u6483\uFF1AY\uFF0B\u7A7A\u4E2D\u5224\u5B9A\u6642"
     battleType: "\u30B9\u30D4\u30FC\u30C9\u578B"
   - characterName: "\u96FB\u5B50\u30EC\u30F3\u30B8"
-    description: 
+    description: "\u30B8\u30E3\u30F3\u30D7\uFF1AA\n\u30B3\u30FC\u30C9\u653B\u6483\uFF1AB\uFF0BB\n\u30EC\u30F3\u30B8\u7206\u767A\uFF1AY"
     battleType: "\u30D1\u30EF\u30FC\u578B"
   - characterName: "\u30A6\u30A9\u30FC\u30BF\u30FC\u30B5\u30FC\u30D0\u30FC"
-    description: 
+    description: "\u30B8\u30E3\u30F3\u30D7\uFF1AA\n\u51B7\u6C34\uFF1AX\n\u71B1\u6E6F\uFF1AY\n\u5674\u5C04\uFF1AB"
     battleType: "\u59A8\u5BB3\u578B"
   - characterName: "\u6247\u98A8\u6A5F"
-    description: 
+    description: "\u30B8\u30E3\u30F3\u30D7\uFF1AA\n\u4E0A\u6607\uFF1AB\n\u6696\u98A8\uFF1AY\n\u51B7\u98A8\uFF1AX"
     battleType: "\u59A8\u5BB3\u578B"
   descriptionPanel1: {fileID: 488040283}
   nameText1: {fileID: 770574975}
@@ -1224,7 +1224,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.087575644, g: 0.09068191, b: 0.4528302, a: 0.392}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2446,7 +2446,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.08232467, g: 0.09288322, b: 0.4716981, a: 0.392}
+  m_Color: {r: 0.08232467, g: 0.09288322, b: 0.4716981, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2505,8 +2505,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -325}
-  m_SizeDelta: {x: 370, y: 25}
+  m_AnchoredPosition: {x: 15, y: -325}
+  m_SizeDelta: {x: 401.949, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1103079599
 CanvasRenderer:
@@ -2601,7 +2601,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 2.566559, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -3083,7 +3083,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -30}
+  m_AnchoredPosition: {x: -60, y: -30}
   m_SizeDelta: {x: 370, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1377884421
@@ -3463,8 +3463,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -155}
-  m_SizeDelta: {x: 370, y: 30}
+  m_AnchoredPosition: {x: 40, y: -70}
+  m_SizeDelta: {x: 450, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1509521325
 CanvasRenderer:
@@ -4238,8 +4238,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -155}
-  m_SizeDelta: {x: 370, y: 30}
+  m_AnchoredPosition: {x: -20, y: -70}
+  m_SizeDelta: {x: 450, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1860628148
 CanvasRenderer:
