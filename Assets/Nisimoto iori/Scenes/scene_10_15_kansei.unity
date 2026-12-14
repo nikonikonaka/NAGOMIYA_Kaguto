@@ -1519,12 +1519,32 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1244393228999681011, guid: a1304f20b4657904186f706fbe73624d, type: 3}
+      propertyPath: m_Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1244393228999681011, guid: a1304f20b4657904186f706fbe73624d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1244393228999681011, guid: a1304f20b4657904186f706fbe73624d, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2444069322316073281, guid: a1304f20b4657904186f706fbe73624d, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2839800355119899721, guid: a1304f20b4657904186f706fbe73624d, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4481315867419617266, guid: a1304f20b4657904186f706fbe73624d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4481315867419617266, guid: a1304f20b4657904186f706fbe73624d, type: 3}
+      propertyPath: m_Color.a
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5723611031431006096, guid: a1304f20b4657904186f706fbe73624d, type: 3}
