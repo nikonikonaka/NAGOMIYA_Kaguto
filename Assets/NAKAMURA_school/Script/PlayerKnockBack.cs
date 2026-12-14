@@ -42,9 +42,9 @@ public class PlayerKnockback : MonoBehaviour
         yield return new WaitForSeconds(time);
 
         if (p1 != null)
-            p1.StartLock(0.4f);
+            p1.StartLock(0.51f);
 
         if (p2 != null)
-            p2.StartLock(0.4f);
+            p2.StartLock(0.51f);
     }
 }
