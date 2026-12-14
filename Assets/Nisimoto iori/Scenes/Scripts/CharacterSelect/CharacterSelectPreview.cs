@@ -24,6 +24,9 @@ public class CharacterSelectPreview : MonoBehaviour
     public GameObject player1ReadyText;
     public GameObject player2ReadyText;
 
+    [Header("キャラ技説明UI")]
+    public CharacterDescriptionUI descriptionUI;
+
     private int player1Index = 0;
     private int player2Index = 1;
 
@@ -68,6 +71,15 @@ public class CharacterSelectPreview : MonoBehaviour
 
         if (player2ReadyText != null)
             player2ReadyText.SetActive(false);
+
+        // 初期カーソル位置の説明を表示
+        if (descriptionUI != null)
+        {
+            descriptionUI.UpdateDescription(
+                player1Index,
+                player2Index
+            );
+        }
     }
 
     void Update()
@@ -170,6 +182,14 @@ public class CharacterSelectPreview : MonoBehaviour
             % characterPrefabs.Length;
 
         ShowPlayer1();
+
+        if (descriptionUI != null)
+        {
+            descriptionUI.UpdateDescription(
+                player1Index,
+                player2Index
+            );
+        }
     }
 
     void ChangePlayer2(int direction)
@@ -179,6 +199,14 @@ public class CharacterSelectPreview : MonoBehaviour
             % characterPrefabs.Length;
 
         ShowPlayer2();
+
+        if (descriptionUI != null)
+        {
+            descriptionUI.UpdateDescription(
+                player1Index,
+                player2Index
+            );
+        }
     }
 
     void ShowPlayer1()
