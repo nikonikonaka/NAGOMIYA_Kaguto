@@ -105,22 +105,23 @@ public class CharacterSelectPreview : MonoBehaviour
 
     void CheckPlayer1(Gamepad pad)
     {
-        if (player1Confirmed)
-            return;
-
         if (pad.buttonSouth.wasPressedThisFrame)
         {
-            player1Confirmed = true;
+            player1Confirmed = !player1Confirmed;
 
             if (player1ReadyText != null)
-                player1ReadyText.SetActive(true);
+                player1ReadyText.SetActive(player1Confirmed);
 
             if (SEManager.Instance != null)
                 SEManager.Instance.PlayConfirm();
 
-            Debug.Log("1P キャラクター決定！");
-            return;
+            Debug.Log(player1Confirmed
+                ? "1P キャラクター決定！"
+                : "1P 決定解除！");
         }
+
+        if (player1Confirmed)
+            return;
 
         bool left =
             pad.dpad.left.isPressed ||
@@ -139,24 +140,26 @@ public class CharacterSelectPreview : MonoBehaviour
         p1RightHeld = right;
     }
 
+
     void CheckPlayer2(Gamepad pad)
     {
-        if (player2Confirmed)
-            return;
-
         if (pad.buttonSouth.wasPressedThisFrame)
         {
-            player2Confirmed = true;
+            player2Confirmed = !player2Confirmed;
 
             if (player2ReadyText != null)
-                player2ReadyText.SetActive(true);
+                player2ReadyText.SetActive(player2Confirmed);
 
             if (SEManager.Instance != null)
                 SEManager.Instance.PlayConfirm();
 
-            Debug.Log("2P キャラクター決定！");
-            return;
+            Debug.Log(player2Confirmed
+                ? "2P キャラクター決定！"
+                : "2P 決定解除！");
         }
+
+        if (player2Confirmed)
+            return;
 
         bool left =
             pad.dpad.left.isPressed ||
@@ -174,6 +177,7 @@ public class CharacterSelectPreview : MonoBehaviour
         p2LeftHeld = left;
         p2RightHeld = right;
     }
+
 
     void ChangePlayer1(int direction)
     {
