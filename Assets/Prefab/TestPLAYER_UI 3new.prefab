@@ -289,6 +289,7 @@ GameObject:
   - component: {fileID: 4938252815108690824}
   - component: {fileID: 5954842848089569950}
   - component: {fileID: 2313058465123495503}
+  - component: {fileID: 8691841335683046856}
   m_Layer: 4
   m_Name: TestPLAYER_UI 3new
   m_TagString: Player
@@ -655,7 +656,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 5
-  jumpPower: 7
+  jumpPower: 14
   dashSpeed: 6
   dashTime: 1
   attackDamage: 10
@@ -808,6 +809,26 @@ MonoBehaviour:
   useWater: 1
   waterCharge: {fileID: 758333240523406139}
   consumeAura: 25
+--- !u!114 &8691841335683046856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4013479863258977812}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83f3419bb30b0f44a9325342c9d44f46, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bulletPrefab: {fileID: 6110230035159055822, guid: 447a318491a77ba4eae7b021c60055d7, type: 3}
+  shotPoint: {fileID: 8484660891881028519}
+  coolTime: 0.5
+  throwPowerX: 1
+  throwPowerY: -3
+  useWater: 1
+  waterCharge: {fileID: 0}
+  consumeAura: 10
 --- !u!1 &4561969430431875325
 GameObject:
   m_ObjectHideFlags: 0
