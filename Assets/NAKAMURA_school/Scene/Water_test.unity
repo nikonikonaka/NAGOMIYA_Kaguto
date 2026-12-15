@@ -311,6 +311,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 8018076467099214565, guid: 48b10883727a90a44a53a6eaf5425f91, type: 3}
+      propertyPath: jumpPower
+      value: 16
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 2138578660465352198, guid: 48b10883727a90a44a53a6eaf5425f91, type: 3}
@@ -472,6 +476,9 @@ MonoBehaviour:
   healthBar: {fileID: 1270707809}
   damageReduce: 1
   reduceRate: 0.04
+  audioSource: {fileID: 0}
+  damageSE: {fileID: 0}
+  damageEffectPrefab: {fileID: 0}
 --- !u!61 &103467797
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2570,6 +2577,9 @@ MonoBehaviour:
   coolTime: 0.5
   throwPowerX: 1
   throwPowerY: -3
+  useWater: 1
+  waterCharge: {fileID: 0}
+  consumeAura: 10
 --- !u!1001 &5932285885130087832
 PrefabInstance:
   m_ObjectHideFlags: 0
