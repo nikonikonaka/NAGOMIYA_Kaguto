@@ -71,6 +71,14 @@ public class BattleCharacterSpawner : MonoBehaviour
             player2SpawnPoint.rotation
         );
 
+        // 2P‚ğÅ‰‚¾‚¯¶Œü‚«‚É‚·‚é
+        SpriteRenderer sr = player2Object.GetComponent<SpriteRenderer>();
+
+        if (sr != null)
+        {
+            sr.flipX = true;
+        }
+
         player2Object.name = "BattlePlayer2";
 
         // ‘€ìŠ„‚è“–‚Ä
