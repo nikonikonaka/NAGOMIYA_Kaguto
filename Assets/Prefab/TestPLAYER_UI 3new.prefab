@@ -1471,7 +1471,7 @@ MonoBehaviour:
   maxHealth: 10000
   healthBar: {fileID: 0}
   damageReduce: 1
-  reduceRate: 0.145
+  reduceRate: 0.201
   audioSource: {fileID: 0}
   damageSE: {fileID: 0}
   damageEffectPrefab: {fileID: 0}
