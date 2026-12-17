@@ -2232,6 +2232,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1932211633 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7127322383078793352, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
+  m_PrefabInstance: {fileID: 2042224092921969013}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1932211637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1932211633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f79173c72c773194c89329f684806337, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isGround: 0
 --- !u!1 &1934507504
 GameObject:
   m_ObjectHideFlags: 0
@@ -2464,6 +2482,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2810009603282022274, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
+      propertyPath: normalJumpPower
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 3452367862711295557, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: downAngle
       value: 30
@@ -2480,6 +2502,10 @@ PrefabInstance:
       propertyPath: healthBar
       value: 
       objectReference: {fileID: 1270707809}
+    - target: {fileID: 5908318642024751171, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
+      propertyPath: jumpPower
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 5954842848089569950, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -2538,6 +2564,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5694567532212652517, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
       insertIndex: -1
       addedObject: {fileID: 371800981}
+    - targetCorrespondingSourceObject: {fileID: 7127322383078793352, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1932211637}
   m_SourcePrefab: {fileID: 100100000, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
 --- !u!4 &2042224092921969014 stripped
 Transform:
