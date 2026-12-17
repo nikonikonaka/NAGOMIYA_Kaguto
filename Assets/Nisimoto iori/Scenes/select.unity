@@ -879,6 +879,9 @@ MonoBehaviour:
   - characterName: "\u6247\u98A8\u6A5F"
     description: "\u30B8\u30E3\u30F3\u30D7\uFF1AA\n\u4E0A\u6607\uFF1AB\n\u6696\u98A8\uFF1AY\n\u51B7\u98A8\uFF1AX\n\u30B3\u30FC\u30C9\u30CB\u30E7\u30C3\u30AD\uFF1AX\u2192X"
     battleType: "\u59A8\u5BB3\u578B"
+  - characterName: "\u30C6\u30EC\u30D3"
+    description: "\u30B8\u30E3\u30F3\u30D7\uFF1AA\n\u4E0A\u6607\uFF1AB\n\u6696\u98A8\uFF1AY\n\u51B7\u98A8\uFF1AX\n\u30B3\u30FC\u30C9\u30CB\u30E7\u30C3\u30AD\uFF1AX\u2192X"
+    battleType: "\u59A8\u5BB3\u578B"
   descriptionPanel1: {fileID: 488040283}
   nameText1: {fileID: 770574975}
   descriptionText1: {fileID: 1509521326}
@@ -2372,6 +2375,7 @@ MonoBehaviour:
   - {fileID: 8597429736026469174, guid: 0a4d695857ccec5458f1580c99def8c5, type: 3}
   - {fileID: 4013479863258977812, guid: d8ab7010da558b2478ed91445f22f109, type: 3}
   - {fileID: 3898296107131600011, guid: c4bac9e1c73839b46bbaee0294ca38a6, type: 3}
+  - {fileID: 1870664748953113562, guid: 89e12197ddb40d34ea881cb27f87695a, type: 3}
   player1PreviewPoint: {fileID: 2142538999}
   player2PreviewPoint: {fileID: 593044177}
   battleSceneName: scene_10_15_kansei
