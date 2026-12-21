@@ -599,6 +599,12 @@ MonoBehaviour:
   minForce: 10
   maxForce: 35
   attackUpForce: 5
+  waterJumpCost: 20
+  normalJumpPower: 15
+  waterJumpMultiplier: 2.3
+  downWaterOffset: {x: 0, y: -1.5}
+  downAttackOffset: {x: 0, y: -1.5}
+  downAttackSize: {x: 1.5, y: 3}
 --- !u!114 &8143495614036521577
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -656,7 +662,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 5
-  jumpPower: 14
+  jumpPower: 7
   dashSpeed: 6
   dashTime: 1
   attackDamage: 10
