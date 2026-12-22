@@ -290,6 +290,7 @@ GameObject:
   - component: {fileID: 5954842848089569950}
   - component: {fileID: 2313058465123495503}
   - component: {fileID: 8691841335683046856}
+  - component: {fileID: 2744904179814106094}
   m_Layer: 4
   m_Name: TestPLAYER_UI 3new
   m_TagString: Player
@@ -354,9 +355,9 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_CompositeOperation: 0
+  m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 0.14877987, y: 1.5036747}
+  m_Offset: {x: 0.08654845, y: 1.3858604}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -366,7 +367,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.452566, y: 12.750322}
+  m_Size: {x: 5.541233, y: 12.98595}
   m_EdgeRadius: 0
 --- !u!50 &6732772983554263046
 Rigidbody2D:
@@ -835,6 +836,79 @@ MonoBehaviour:
   useWater: 1
   waterCharge: {fileID: 0}
   consumeAura: 10
+--- !u!66 &2744904179814106094
+CompositeCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4013479863258977812}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_GeometryType: 1
+  m_GenerationType: 0
+  m_EdgeRadius: 0
+  m_ColliderPaths:
+  - m_Collider: {fileID: 5955295342957004815}
+    m_ColliderPaths:
+    - - X: 5461091
+        Y: 13155636
+      - X: -5813278
+        Y: 13155636
+      - X: -5813278
+        Y: -8527573
+      - X: 5461091
+        Y: -8527573
+  - m_Collider: {fileID: 5391327175320641586}
+    m_ColliderPaths:
+    - - X: 5498484
+        Y: -8372676
+      - X: -5765997
+        Y: -8372676
+      - X: -5765997
+        Y: -12844422
+      - X: 5498484
+        Y: -12844422
+  m_CompositePaths:
+    m_Paths:
+    - - {x: 0.5498191, y: -1.2844422}
+      - {x: 0.5498191, y: -0.83726764}
+      - {x: 0.5461091, y: -0.8372382}
+      - {x: 0.5460798, y: 1.3155636}
+      - {x: -0.5813278, y: 1.3155344}
+      - {x: -0.58129853, y: -0.85275733}
+      - {x: -0.5765997, y: -0.8527867}
+      - {x: -0.5765704, y: -1.2844422}
+  m_VertexDistance: 0.0005
+  m_OffsetDistance: 0.00005
+  m_UseDelaunayMesh: 0
+  m_CompositeGameObject: {fileID: 4013479863258977812}
 --- !u!1 &4561969430431875325
 GameObject:
   m_ObjectHideFlags: 0
@@ -1448,9 +1522,9 @@ BoxCollider2D:
     m_Bits: 4294967295
   m_IsTrigger: 0
   m_UsedByEffector: 0
-  m_CompositeOperation: 0
+  m_CompositeOperation: 1
   m_CompositeOrder: 0
-  m_Offset: {x: 0.044716835, y: -6.3533998}
+  m_Offset: {x: 0.06574011, y: -6.3533998}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1460,7 +1534,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.382209, y: 2.6781034}
+  m_Size: {x: 5.536373, y: 2.6781034}
   m_EdgeRadius: 0
 --- !u!114 &9121677615411104327
 MonoBehaviour:
