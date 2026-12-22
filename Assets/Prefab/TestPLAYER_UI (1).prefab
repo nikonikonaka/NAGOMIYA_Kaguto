@@ -495,9 +495,9 @@ MonoBehaviour:
   attackTime: 1
   damage: 360
   baseSpeed: 15
-  auraSpeed: 8
+  auraSpeed: 5
   maxAura: 10
-  auraResetTime: 10
+  auraResetTime: 5
   screwPowerX: 5
   screwPowerY: -1
   screwTime: 1
