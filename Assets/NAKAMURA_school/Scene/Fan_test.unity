@@ -1348,6 +1348,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2765342699664663297, guid: 0f6a5546464865d4ea686c9bbd5ef1f2, type: 3}
   m_PrefabInstance: {fileID: 1428333755}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1453922046 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3898296107131600011, guid: c4bac9e1c73839b46bbaee0294ca38a6, type: 3}
+  m_PrefabInstance: {fileID: 3501954083347892288}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1461404550
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2142,7 +2147,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3898296107131600011, guid: c4bac9e1c73839b46bbaee0294ca38a6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8018076467093763453}
   m_SourcePrefab: {fileID: 100100000, guid: c4bac9e1c73839b46bbaee0294ca38a6, type: 3}
 --- !u!1001 &5256642516404106681
 PrefabInstance:
@@ -2329,12 +2337,50 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5812798291750653614, guid: c4bac9e1c73839b46bbaee0294ca38a6, type: 3}
   m_PrefabInstance: {fileID: 3501954083347892288}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1453922046}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1be62dc649af65647b505cb4750eeaf4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &8018076467093763453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1453922046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69174e2b10765f945b55cc3f9a0a790d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player1: {fileID: 8018076467093763451}
+  player2: {fileID: 0}
+  leftKey: 15
+  rightKey: 18
+  upKey: 37
+  downKey: 33
+  rightStickLeft: 24
+  rightStickRight: 26
+  rightStickUp: 23
+  rightStickDown: 25
+  buttonA: 1
+  buttonB: 19
+  buttonX: 31
+  buttonY: 32
+  buttonL: 40
+  buttonR: 17
+  buttonZL: 51
+  buttonZR: 52
+  buttonPlus: 2
+  buttonMinus: 65
+  buttonLeftStick: 20
+  buttonRightStick: 22
+  dpadUp: 63
+  dpadDown: 64
+  dpadLeft: 61
+  dpadRight: 62
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
